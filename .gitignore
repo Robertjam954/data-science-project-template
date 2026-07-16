@@ -1,0 +1,57 @@
+# === Data & sensitive artifacts (keep local) =============================
+# All real data stays out of version control. The folder structure is kept
+# via .gitkeep files (force-added below). Never commit patient/PHI or data
+# under a controlled-access agreement.
+data/**
+!data/**/
+!data/**/.gitkeep
+!data/README.md
+
+# Manuscript drafts / not-for-publication docs
+docs/**
+!docs/**/
+!docs/**/.gitkeep
+reports/**
+!reports/**/
+!reports/**/.gitkeep
+*.rtf
+*.docx
+*.doc
+# PDFs are usually references/manuscripts - ignore by default, allow if needed
+*.pdf
+
+# === Secrets / env ========================================================
+.env
+.env.*
+!env.example
+
+# === Python ===============================================================
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+.venv-*/
+env/
+venv/
+.ipynb_checkpoints/
+
+# === R / renv =============================================================
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+
+# === OS / editor ==========================================================
+.DS_Store
+.vscode/

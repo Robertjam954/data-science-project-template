@@ -1,0 +1,13 @@
+# Core data-science stack. Pin versions once your analysis stabilizes
+# (pip freeze > requirements.txt), or manage with pip-tools.
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+jupyterlab
+python-dotenv
+openpyxl        # xlsx I/O
+pyarrow         # parquet I/O
